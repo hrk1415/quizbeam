@@ -288,7 +288,17 @@ export default function App() {
             Excerpts from Wikipedia&rsquo;s REST API, sealed server-side by the Primus zkTLS
             attestor. Revealing the proof reveals the answer.
           </span>
-          <span>{question ? `Snapshot cached ${new Date(question.cachedAt).toLocaleTimeString()}` : ""}</span>
+          <span>
+            Developer: <strong>Hasinur</strong> · X:{" "}
+            <a href="https://x.com/hasinur1995" target="_blank" rel="noreferrer noopener">
+              @hasinur1995
+            </a>{" "}
+            · GitHub:{" "}
+            <a href="https://github.com/hrk1415" target="_blank" rel="noreferrer noopener">
+              github.com/hrk1415
+            </a>
+            {question ? ` · Cached ${new Date(question.cachedAt).toLocaleTimeString()}` : ""}
+          </span>
         </footer>
       </main>
     </div>
